@@ -1,5 +1,8 @@
+beautifulsoup4
 bs4
 Django
 djangorestframework
 requests
-urllib3venv
+urllib3==2.5.0
+apscheduler
+django-apscheduler
